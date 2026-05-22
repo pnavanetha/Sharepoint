@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "test-sp-fx-client-side-solution",
+    "id": "38c27858-a2a3-41d6-be86-9a01363e7b87",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "TestSPFx description"
+      },
+      "longDescription": {
+        "default": "TestSPFx description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "test-sp-fx Feature",
+        "description": "The feature that activates elements of the test-sp-fx solution.",
+        "id": "fcd1e11d-1e73-4a33-b7af-ff06dd3a3cbf",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/test-sp-fx.sppkg"
+  }
+}
